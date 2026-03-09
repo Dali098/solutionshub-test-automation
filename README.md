@@ -1,2 +1,12 @@
-This is a Java-based Cucumber test automation framework.
-Tech specific: Java 11, Cucumber, JUnit 5.
+# SolutionsHub Test Automation
+
+Automated UI tests for the EPAM SolutionsHub website.
+
+Tech stack:
+- Java
+- Selenium
+- Cucumber
+- Gradle
+
+Run tests:
+./gradlew clean test
